@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "MeusPedidos",
+    "slug": "meus-pedidos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "meuspedidos",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#09090b"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.meuspedidos"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#09090b"
+      },
+      "package": "com.yourcompany.meuspedidos"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
